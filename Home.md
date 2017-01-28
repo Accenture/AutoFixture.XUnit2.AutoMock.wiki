@@ -1,0 +1,1 @@
+Welcome to the AutoFixture.XUnit2.AutoMoq wiki!
